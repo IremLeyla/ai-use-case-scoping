@@ -17,9 +17,11 @@ This skill is built to be honest rather than enthusiastic. It checks whether AI 
 1. **Short first verdict:** 3–5 sentences with the likely verdict and the one insight that matters most.
 2. **Up to 4 questions** that could still change the verdict, each with example answers.
 3. **One-page scoping document:** problem today, users, data, "Do we need AI?", approach, success metrics, the 3 most relevant risks, a 2–4 week pilot with a stop criterion, open questions.
-4. **Clear verdict.** If the skill recommends a smaller version of the idea, the original idea gets its own verdict too.
+4. **Clear verdict.** The first verdict is provisional: if your answers point elsewhere, the skill changes it and says which answer changed it. If it recommends a smaller version of the idea, the original idea gets its own verdict too.
 
-Say "just do it" to skip the questions. Mention that you are preparing a workshop, and you also get 5–7 questions to guide a team through the topic.
+Legal blockers, like EU AI Act high-risk areas or health data, always appear in the risk table.
+
+Say "just do it" to skip the questions. Bring several ideas at once, and you get a short comparison table and a recommendation which one to scope first. Mention that you are preparing a workshop, and you also get 5–7 questions to guide a team through the topic.
 
 The skill answers in the language you write in.
 
@@ -30,9 +32,11 @@ Real test runs (in German):
 | Idea | Verdict |
 | --- | --- |
 | [Startup with 600 support tickets a week, CEO wants a chatbot](examples/01-support-chatbot.md) | Go, but smaller: reply drafts with human review first |
+| [Same startup, same question, different answers: general questions, up-to-date help center](examples/05-support-chatbot-flipped.md) | First impression "Go, but smaller", changed to **Go** after the answers |
 | [Daycare wants AI to write children's development reports automatically](examples/02-kita-reports.md) | Not now; as a drafting aid with staff review: Go, but smaller |
 | [Online shop wants to find the most common complaints in 3,000 reviews a month](examples/03-review-analysis.md) | Go |
 | [12-person trade business wants AI to forecast 3 years of revenue, with no digital numbers](examples/04-revenue-forecast.md) | Not now; digitise the numbers and plan with scenarios first: Go |
+| [Agency with three AI ideas: social posts, screening job applications, drafting offers](examples/06-three-ideas.md) | Comparison table: offers Go, social posts Go but smaller, job applications Not now |
 
 ## Install
 
@@ -61,6 +65,10 @@ ai-use-case-scoping/
 - The scoping is only as good as the information you give it. Check the assumptions it marks.
 - It gives orientation on GDPR and the EU AI Act, not legal advice. For sensitive cases, involve your data protection officer or legal team.
 - The verdict supports a decision; people still make it.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Free to use, change and share, including commercially, as long as the copyright notice stays.
 
 ## About
 

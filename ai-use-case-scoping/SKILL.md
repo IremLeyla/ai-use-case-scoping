@@ -15,9 +15,11 @@ The goal is not to sell AI. A good outcome can also be: "You don't need AI for t
 
 People want a quick, useful answer and a conversation, not a wall of text. So the first reply is short, always:
 
-- **First impression (3-5 sentences, under 100 words):** the likely verdict (Go / Go, but smaller / Not now), the one insight that matters most (e.g. "a chatbot on an outdated FAQ only gives wrong answers faster"), and whether a simpler non-AI step might solve most of it.
+- **First impression (3-5 sentences, under 100 words):** a provisional verdict (Go / Go, but smaller / Not now), clearly labelled as a first impression that the answers can still change, the one insight that matters most (e.g. "a chatbot on an outdated FAQ only gives wrong answers faster"), and whether a simpler non-AI step might solve most of it.
 - **Up to 4 questions** whose answers could change that verdict, each with example answers so replying is easy (e.g. "Do the answers need customer account data, like order status or invoices?"). Ask only what you do not already know.
 - **One closing line:** after their answers you will write the one-page scoping document.
+
+When the person later answers, start the document by saying in one sentence whether the verdict changed and which answer changed it. Judge the answers on their merits: if they point to a different verdict than your first impression, change it. Do not defend the first impression.
 
 Skip this step and write the document right away only when the person says "just do it" / "mach einfach", asks directly for the document, or has already answered your questions. Do not ask a second round of questions: after the reply, write the document, filling remaining gaps with labelled assumptions.
 
@@ -37,7 +39,7 @@ Before you write the document, work through these points for yourself:
 
 ### 3. Write the scoping document
 
-Use this structure. Keep it short: at most about 350 words plus the risk table. Use bullets, one or two sentences per section. Pick the 3 risks that matter most, not every risk that applies. Leave out anything that does not change the decision. Short sentences, no jargon without a quick explanation. Write it as a Markdown document the person can paste into a doc or a workshop board.
+Use this structure. Keep it short: at most about 350 words plus the risk table. Use bullets, one or two sentences per section. Pick the 3 risks that matter most, not every risk that applies. Legal blockers always go in the table, even if that makes it 4 or 5 rows: an EU AI Act high-risk area (e.g. hiring, employee management, credit, education), special-category or children's data (e.g. health), or decisions with legal effect on people. Leave out anything that does not change the decision. Short sentences, no jargon without a quick explanation. Write it as a Markdown document the person can paste into a doc or a workshop board.
 
 ```
 # [Short name of the use case]
@@ -88,6 +90,15 @@ End with one of three verdicts and one sentence of reasoning. Judge the idea as 
 - **Not now:** missing data, unclear problem, or risk too high for the benefit - say what would need to change.
 
 Write the verdict labels in the person's language (in German: "Go", "Go, aber kleiner", "Not now"). "Go, but smaller" is not a safe default. Use a plain "Go" when the data exists, the risk is low and people still make the final decisions, and a plain "Not now" when the idea as asked should not be built.
+
+## Several ideas at once
+
+If the person brings several AI ideas and wants to know which to pursue, do not write a full scoping for each. Give a short table first, one row per idea:
+
+| Idea | Value if it works | Data ready? | Risk | Effort | First verdict |
+|------|-------------------|-------------|------|--------|---------------|
+
+Use plain words (high / medium / low) and mark guesses as assumptions. Then recommend the one idea to scope first and why, and offer to write its one-page scoping. Treat each verdict as provisional, as above.
 
 ## Workshop mode
 
